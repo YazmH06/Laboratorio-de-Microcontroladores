@@ -1,0 +1,30 @@
+// C++ code
+//
+void setup()
+{
+ DDRD=0b01110111; //Configurar puerto D como SALIDA 
+}
+
+void loop()
+{
+    // Letra A
+  PORTD = 0b01110111;
+  delay(1000);
+
+  // Letra E
+  PORTD = 0b01111001;
+  delay(1000);
+
+  // Letra I
+  PORTD = 0b00000110;
+  delay(1000);
+
+  // Letra O
+  PORTD = 0b00111111;
+  delay(1000);
+
+  // Letra U
+  PORTD = 0b00111110;
+  delay(1000);
+  
+}
